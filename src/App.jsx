@@ -1,3 +1,4 @@
+import Waitlist from './components/Waitlist.jsx'
 import content from './content.js'
 import './App.css'
 
@@ -20,7 +21,7 @@ function App() {
               {item.label}
             </a>
           ))}
-          <a className="site-nav__cta" href="#apply">
+          <a className="site-nav__cta" href="#waitlist">
             {content.hero.cta}
           </a>
         </nav>
@@ -41,7 +42,7 @@ function App() {
             <p className="hero-section__description">
               {content.hero.description}
             </p>
-            <a className="button button--primary" href="#apply">
+            <a className="button button--primary" href="#waitlist">
               {content.hero.cta}
               <span aria-hidden="true">↗</span>
             </a>
@@ -122,16 +123,45 @@ function App() {
           </div>
         </section>
 
-        <section className="apply-section" id="apply">
-          <div className="apply-section__inner">
-            <p className="eyebrow">{content.apply.eyebrow}</p>
-            <h2>{content.apply.title}</h2>
-            <p className="apply-section__description">
-              {content.apply.description}
-            </p>
-            <span className="apply-status">{content.apply.status}</span>
+        <section
+          className="content-section how-it-works-section"
+          aria-labelledby="how-it-works-title"
+        >
+          <div className="section-heading section-heading--center">
+            <p className="eyebrow">{content.howItWorks.eyebrow}</p>
+            <h2 id="how-it-works-title">{content.howItWorks.title}</h2>
+          </div>
+          <div className="steps-grid">
+            {content.howItWorks.steps.map((step) => (
+              <article className="step-card" key={step.number}>
+                <span className="step-card__number">{step.number}</span>
+                <h3>{step.title}</h3>
+                <p>{step.description}</p>
+              </article>
+            ))}
           </div>
         </section>
+
+        <section
+          className="content-section faq-section"
+          id="faq"
+          aria-labelledby="faq-title"
+        >
+          <div className="section-heading section-heading--center">
+            <p className="eyebrow">{content.faq.eyebrow}</p>
+            <h2 id="faq-title">{content.faq.title}</h2>
+          </div>
+          <div className="faq-list">
+            {content.faq.items.map((item) => (
+              <details className="faq-item" key={item.question}>
+                <summary>{item.question}</summary>
+                <p>{item.answer}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <Waitlist />
       </main>
 
       <footer className="site-footer">

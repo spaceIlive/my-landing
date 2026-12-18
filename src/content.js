@@ -4,6 +4,7 @@ const content = {
     { label: '서비스 소개', href: '#about' },
     { label: '튜터 혜택', href: '#benefits' },
     { label: '지원 자격', href: '#qualifications' },
+    { label: '자주 묻는 질문', href: '#faq' },
   ],
   accessibility: {
     navigationLabel: '주요 메뉴',
@@ -70,12 +71,65 @@ const content = {
     ],
     note: '점수 인증 서류는 지원 단계에서 제출하지 않아도 됩니다.',
   },
-  apply: {
-    eyebrow: 'JOIN THE FIRST COHORT',
-    title: '당신의 경험을 기다립니다.',
+  howItWorks: {
+    eyebrow: 'HOW IT WORKS',
+    title: '이용 방법',
+    steps: [
+      {
+        number: '01',
+        title: '이메일 주소 입력',
+        description: '대기자 등록 폼에 사용할 이메일 주소를 입력합니다.',
+      },
+      {
+        number: '02',
+        title: '이 브라우저에 등록',
+        description:
+          '등록하기를 누르면 이메일이 현재 브라우저의 저장 공간에 보관됩니다.',
+      },
+      {
+        number: '03',
+        title: '등록 인원 확인',
+        description:
+          '이 브라우저에서 등록된 대기자 수를 폼 아래에서 확인할 수 있습니다.',
+      },
+    ],
+  },
+  faq: {
+    eyebrow: 'FAQ',
+    title: '자주 묻는 질문',
+    items: [
+      {
+        question: '어떤 튜터가 대기자 등록을 할 수 있나요?',
+        answer:
+          'IB DP를 이수하고 최종 점수 43점 이상을 받은 국제학교 출신 튜터를 대상으로 합니다.',
+      },
+      {
+        question: '등록한 이메일은 어디에 저장되나요?',
+        answer:
+          '이메일은 현재 브라우저의 localStorage에만 저장되며 서버로 전송되지 않습니다.',
+      },
+      {
+        question: '같은 이메일로 여러 번 등록할 수 있나요?',
+        answer:
+          '이미 등록된 이메일은 중복으로 저장하지 않습니다.',
+      },
+    ],
+  },
+  waitlist: {
+    eyebrow: 'EARLY ACCESS',
+    title: '대기자 등록',
     description:
-      '지원 양식은 준비 중입니다. 공개되면 이곳에서 안내해 드릴 예정이며, 지원 단계에서는 점수 인증 서류를 요청하지 않습니다.',
-    status: '지원 양식 공개 준비 중',
+      '이메일을 등록하고 Premium IB의 정식 오픈과 튜터 지원 안내를 받아보세요.',
+    emailLabel: '이메일 주소',
+    emailPlaceholder: 'name@example.com',
+    submit: '등록하기',
+    error: '올바른 이메일 주소를 입력해 주세요.',
+    done: '대기자 등록이 완료되었습니다.',
+    storageError:
+      '브라우저에서 이메일을 읽거나 저장하지 못했습니다. 브라우저 저장 설정을 확인한 뒤 다시 시도해 주세요.',
+    countLabel: '이 브라우저에서 등록된 대기자: {count}명',
+    privacyNotice:
+      '등록한 이메일은 이 브라우저의 저장 공간에만 보관되며 서버로 전송되지 않습니다.',
   },
   footer: {
     copyright: '© 2026 Premium IB. All rights reserved.',
